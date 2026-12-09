@@ -1,0 +1,15 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.cache
+*.log
+*.tmp
+*.temp
+*.bak
+*.pidb
+*.svclog
+*.scc
