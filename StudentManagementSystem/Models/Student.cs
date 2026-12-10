@@ -5,9 +5,11 @@ namespace StudentManagementSystem.Models
     public class Student
     {
         [Required]
+        [Range(1, int.MaxValue, ErrorMessage = "Student ID must be a positive number.")]
         public int StudentId { get; set; }
 
         [Required]
+        [RegularExpression(@"^[A-Za-z\s]+$", ErrorMessage = "Full Name must contain letters only.")]
         public string FullName { get; set; } = string.Empty;
 
         [Required]
