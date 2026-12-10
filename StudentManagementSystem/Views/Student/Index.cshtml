@@ -1,0 +1,29 @@
+﻿@model List<global::StudentManagementSystem.Models.Student>
+
+<h2>Student</h2>
+<p><a asp-action="Create" class="btn btn-primary">Add Student</a></p>
+
+<table class="table table-bordered">
+	<thead>
+		<tr>
+			<th>Student ID</th>
+			<th>Full Name</th>
+			<th>Course</th>
+			<th>Year Level</th>
+			<th>Email</th>
+		</tr>
+	</thead>
+
+<tbody>
+	@foreach (var student in Model)
+	{
+		<tr>
+			<td>@student.StudentId</td>
+			<td>@student.FullName</td>
+			<td>@student.Course</td>
+			<td>@student.YearLevel</td>
+			<td>@student.Email</td>
+		</tr>
+	}
+</tbody>
+</table>
